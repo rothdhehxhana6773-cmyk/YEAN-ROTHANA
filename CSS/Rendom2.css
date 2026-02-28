@@ -1,0 +1,156 @@
+@font-face {
+    font-family: "Regular";
+    src: url(/Font/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+}
+
+@font-face {
+    font-family: "Honk";
+    src: url(/Font/Lobster-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Honk-Regular";
+    src: url(/Font/Honk-Regular-VariableFont_MORF\,SHLN.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: 'Poppins';
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffe100, #4c0afe);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    background: #ffffff;
+    width: 30%;
+    height: 450px;
+    padding: 25PX;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    width: 100%;
+    height: 150px;
+    /* background-color: blue; */
+    font-size: 35px;
+    color: brown;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#result {
+    width: 100%;
+    height: 150px;
+    /* background-color: #4c0afe; */
+    font-size: 94px;
+    font-weight: bold;
+    color: #6f7bd9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin: 20px 0; */
+}
+
+button {
+    width: 100%;
+    /* padding: 14px; */
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(135deg, #6f7bd9, #7a5bcf);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn {
+    width: 100%;
+    height: 150px;
+    /* background-color: #4c0afe; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+button:hover {
+    transform: scale(1.0);
+    opacity: 0.95;
+}
+
+button {
+    background-image: linear-gradient(to right, #16A085 0%, #F4D03F 51%, #16A085 100%)
+}
+
+button {
+    /* margin: 10px; */
+    padding: 15px 45px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s;
+    background-size: 200% auto;
+    color: white;
+    box-shadow: 0 0 20px #eee;
+    border-radius: 10px;
+    display: block;
+}
+
+button:hover {
+    background-position: right center;
+    /* change the direction of the change here */
+    color: #fff;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+/* Add New CSS Mutiple box */
+/* Boxes wrapper */
+.box-group {
+    width: 100%;
+    height: 160px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* Each box */
+.box {
+    height: 65px;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #ffffff, #dfe4ea);
+    color: rgb(16, 4, 131);
+    font-size: 37px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.box:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+}
