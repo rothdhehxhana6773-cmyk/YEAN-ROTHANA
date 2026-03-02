@@ -6,7 +6,7 @@ function generateNumber() {
 
         intervalID = setInterval(() => {
             for (let i = 1; i <= 5; i++) {
-                let random = Math.floor(Math.random() * 500) + 1;
+                let random = Math.floor(Math.random() * 100) + 1;
                 document.getElementById("n" + i).innerHTML = random;
             }
         }, 100);
